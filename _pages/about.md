@@ -96,7 +96,8 @@ Hi, I am currently working toward my PhD degree with the State Key Laboratory fo
   IEEE Transactions on Intelligent Transportation Systems
 
 # 🏅 Honors and Awards
-- *2025.06* Liaoning Province Outstanding Graduates
+- *2026.09* Outstanding Master's Dissertation of Liaoning Province
+- *2025.06* Outstanding Graduate of Liaoning Province
 - *2024.10* National Scholarship for Graduate Students.
 - *2022.07* Bronze Award, 10th “Challenge Cup” Anhui Provincial College Students’ Entrepreneurship Plan Competition
 - *2021.09* Silver Award, 7th Anhui Province “Internet+” College Students Innovation and Entrepreneurship Competition (two awards).
