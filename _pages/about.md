@@ -53,6 +53,12 @@ Hi, I am currently working toward my PhD degree with the State Key Laboratory fo
 </div>
 </div> -->
 
+- [2026] [CoDrive: Collaborative Overtaking in Mixed Traffic via Multi-Vehicle LiDAR Perception and Spatial-Temporal Decision.](https://ieeexplore.ieee.org/document/11222861)
+
+  **Hui Qian**, Ning Jiang, Sheng Zhang, Lingkun Meng, Xiangyu Li, Dongxu Wang, Zhi Liu, Liang Zhao, Jie Wu
+
+  IEEE Transactions on Mobile Computing
+
 - [2025] [Fairness-Aware Overtaking Decision Optimization for Mixed Connected and Connectionless Vehicles.](https://ieeexplore.ieee.org/document/11222861)
 
   **Hui Qian**, Liang Zhao, Xiongyan Tang, Ammar Hawbani, Xinzhou Cheng, Lexi Xu, Yuanguo Bi
